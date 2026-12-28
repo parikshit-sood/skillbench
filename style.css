@@ -390,3 +390,8 @@ footer {
     width: 100%;
   }
 }
+.terms { display: block; margin-top: 6px; }
+.legal { max-width: 760px; padding-bottom: 60px; }
+.legal h1, .legal h2 { font-size: clamp(32px, 5vw, 54px); }
+.legal pre { font: 16px/1.65 system-ui, sans-serif; margin: 28px 0; overflow-wrap: anywhere; }
+.legal a:not(.brand) { text-decoration: underline; }
