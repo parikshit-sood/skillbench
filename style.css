@@ -1,0 +1,392 @@
+:root {
+  --ink: #10392f;
+  --paper: #f8f9f3;
+  --muted: #47635a;
+  --rule: #d5dfd5;
+  --lime: #c5fa77;
+  font:
+    16px/1.5 -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* {
+  box-sizing: border-box;
+}
+body,
+figure,
+h1,
+h2,
+h3,
+dd,
+pre {
+  margin: 0;
+}
+.wrap {
+  width: min(1180px, 88%);
+  margin: auto;
+}
+header {
+  border-bottom: 1px solid var(--rule);
+}
+nav,
+footer,
+.row,
+.brand,
+.actions,
+.actions a,
+.navcta,
+.eyebrow {
+  display: flex;
+  align-items: center;
+}
+nav,
+footer {
+  gap: 34px;
+  font-size: 15px;
+  font-weight: 550;
+  padding: 22px 0;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover,
+small a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.brand {
+  margin-right: auto;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 23px;
+  letter-spacing: -1px;
+}
+.brand:hover,
+.actions a:hover,
+.navcta:hover {
+  text-decoration: none;
+}
+a svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.9;
+}
+.navcta,
+.actions a {
+  border: 1px solid var(--ink);
+  padding: 10px 17px;
+  gap: 10px;
+  border-radius: 12px;
+  justify-content: center;
+}
+.navcta svg {
+  width: 16px;
+}
+.actions {
+  gap: 12px;
+  margin: 32px 0 15px;
+}
+.actions a {
+  padding: 15px 24px;
+  font-weight: 600;
+  font-size: 16px;
+}
+.primary {
+  background: var(--ink);
+  color: white;
+}
+.primary svg {
+  color: var(--lime);
+}
+.actions a:hover,
+.navcta:hover {
+  background: var(--lime);
+  color: var(--ink);
+}
+.primary:hover svg {
+  color: inherit;
+}
+.hero,
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+.hero {
+  padding: clamp(54px, 6vw, 98px) 0;
+}
+.eyebrow,
+small,
+.terminal {
+  font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 600;
+  gap: 12px;
+}
+i {
+  background: #50a869;
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  box-shadow: 0 0 0 4px #def1d8;
+  margin-left: 4px;
+}
+h1,
+h2 {
+  letter-spacing: -0.049em;
+  line-height: 0.99;
+  font-weight: 600;
+}
+h1 {
+  font-size: clamp(58px, 6.45vw, 94px);
+  margin: 26px 0 22px;
+}
+em {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: #187252;
+  letter-spacing: -0.06em;
+}
+p {
+  font-size: clamp(17px, 1.4vw, 20px);
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 49ch;
+}
+.intro p {
+  max-width: 44ch;
+}
+small {
+  color: var(--muted);
+  font-size: 12px;
+}
+figure svg {
+  display: block;
+  width: 100%;
+}
+#benchmark {
+  background: #e9f1e7;
+  border-block: 1px solid var(--rule);
+}
+.pair {
+  gap: 9%;
+  padding: 90px 0;
+}
+h2 {
+  font-size: clamp(42px, 4.3vw, 64px);
+  margin: 22px 0;
+}
+dt {
+  font-weight: 650;
+  margin-top: 18px;
+}
+dd {
+  color: var(--muted);
+}
+code {
+  font-size: 0.87em;
+  overflow-wrap: anywhere;
+}
+article,
+.terminal {
+  border: 1px solid #cbdacd;
+  border-radius: 26px;
+  padding: clamp(22px, 3vw, 44px);
+  background: white;
+  box-shadow: 0 12px 38px #0b34230a;
+}
+.row {
+  justify-content: space-between;
+  gap: 8px;
+}
+article .row:first-child {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 22px;
+  font-size: 20px;
+  letter-spacing: -0.04em;
+}
+article span {
+  background: #fff1cc;
+  color: #694d13;
+  font-size: 12px;
+  letter-spacing: 0;
+  padding: 4px 9px;
+  border-radius: 8px;
+}
+h3 {
+  margin: 28px 0 14px;
+}
+meter {
+  display: block;
+  width: 100%;
+  height: 14px;
+  margin: 8px 0 22px;
+  appearance: none;
+  background: #e9efe9;
+  border: none;
+  border-radius: 6px;
+}
+meter::-webkit-meter-bar {
+  background: none;
+  border: 0;
+}
+meter::-webkit-meter-optimum-value {
+  background: #8fa99c;
+  border-radius: 6px;
+}
+meter:last-of-type::-webkit-meter-optimum-value {
+  background: #167152;
+}
+meter::-moz-meter-bar {
+  background: #167152;
+}
+.result {
+  border-top: 1px solid var(--rule);
+  padding-top: 12px;
+}
+.result strong {
+  font-size: 34px;
+  letter-spacing: -0.05em;
+}
+.terminal {
+  background: #10392f;
+  color: white;
+  line-height: 1.55;
+  border: none;
+}
+.terminal .row {
+  border-bottom: 1px solid #456357;
+  color: #c7ded0;
+  font-size: 13px;
+  padding-bottom: 17px;
+  margin-bottom: 22px;
+}
+.terminal b {
+  color: var(--lime);
+}
+pre {
+  font: inherit;
+  white-space: pre-wrap;
+}
+#faq {
+  border-block: 1px solid var(--rule);
+  padding: 54px 0 76px;
+}
+details {
+  border-bottom: 1px solid var(--rule);
+  padding: 20px 0;
+}
+details:last-child {
+  border: none;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 20px;
+}
+details p {
+  max-width: 75ch;
+  font-size: 17px;
+}
+footer {
+  padding: 32px 0;
+}
+@media (max-width: 960px) {
+  .wrap {
+    width: 91%;
+  }
+  .actions a {
+    padding: 13px;
+    font-size: 14px;
+  }
+  .pair {
+    gap: 5%;
+  }
+  .hero small {
+    font-size: 10px;
+  }
+}
+@media (max-width: 790px) {
+  .wide {
+    display: none;
+  }
+  .hero,
+  .pair {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .wrap {
+    width: min(88%, 560px);
+  }
+  .hero,
+  .pair,
+  #faq {
+    padding: 48px 0;
+  }
+  h1 {
+    font-size: clamp(46px, 11.8vw, 68px);
+  }
+  figure {
+    width: 95%;
+    margin: -12px auto;
+  }
+  nav,
+  footer {
+    font-size: 13px;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 18px 0;
+  }
+  .brand {
+    font-size: 19px;
+    gap: 6px;
+  }
+  .brand img {
+    width: 30px;
+    height: 30px;
+  }
+  .navcta {
+    padding: 7px 10px;
+  }
+  .navcta svg {
+    display: none;
+  }
+  .actions {
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .actions a {
+    gap: 6px;
+    flex: auto;
+    padding: 13px 8px;
+  }
+  .hero small {
+    line-height: 1.6;
+    font-size: 12px;
+    display: block;
+  }
+  .terminal {
+    font-size: 14px;
+  }
+}
+@media (max-width: 410px) {
+  nav a[href*="github"] {
+    display: none;
+  }
+  .actions a {
+    width: 100%;
+  }
+}

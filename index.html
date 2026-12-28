@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Skillbench — Free Agent Skills benchmarks for Mac and CLI</title>
+    <meta
+      name="description"
+      content="Test Agent Skills with and without SKILL.md. Compare pass rates, skill discovery, latency and estimated cost with a free macOS desktop app and CLI for Apple Silicon."
+    />
+    <link rel="canonical" href="https://parikshit-sood.github.io/skillbench/" />
+    <meta
+      property="og:title"
+      content="Skillbench — Benchmark your Agent Skills"
+    />
+    <meta
+      property="og:description"
+      content="Run paired evaluations on your Mac. See when skills help, when agents find them and what each run costs."
+    />
+    <meta
+      property="og:url"
+      content="https://parikshit-sood.github.io/skillbench/"
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Skillbench",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "macOS (Apple Silicon)",
+        "url": "https://parikshit-sood.github.io/skillbench/",
+        "softwareVersion": "0.1.0-alpha.1",
+        "downloadUrl": "https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.1/Skillbench-v0.1.0-alpha.1-macos-arm64.dmg",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+  </head>
+  <body>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="0"
+      height="0"
+      style="position: absolute"
+      aria-hidden="true"
+    >
+      <defs>
+        <symbol id="down" viewBox="0 0 24 24">
+          <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+        </symbol>
+        <symbol id="term" viewBox="0 0 24 24">
+          <path d="m4 6 6 6-6 6m9 0h7" />
+        </symbol>
+      </defs>
+    </svg>
+    <header>
+      <nav class="wrap">
+        <a class="brand" href="./"
+          ><img src="mark.svg" width="36" height="36" alt="" />Skillbench</a
+        >
+        <a class="wide" href="#benchmark">How it works</a
+        ><a class="wide" href="#faq">FAQ</a>
+        <a href="https://github.com/parikshit-sood/skillbench/releases"
+          >Releases ↗</a
+        >
+        <a class="navcta" href="#download"
+          >Download <svg><use href="#down" /></svg
+        ></a>
+      </nav>
+    </header>
+    <main>
+      <section class="wrap hero" id="download">
+        <div class="intro">
+          <div class="eyebrow">
+            <i></i> Free for macOS &nbsp; / &nbsp; v0.1.0-alpha.1
+          </div>
+          <h1>Do your skills<br />make agents<br /><em>better?</em></h1>
+          <p>
+            Run the same tasks with and without your Agent Skills. Compare
+            accuracy, discovery, and cost from your Mac or the command line.
+          </p>
+          <div class="actions">
+            <a
+              class="primary"
+              href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.1/Skillbench-v0.1.0-alpha.1-macos-arm64.dmg"
+              ><svg><use href="#down" /></svg>Download app</a
+            >
+            <a
+              href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.1/skillbench-v0.1.0-alpha.1-macos-arm64.zip"
+              ><svg><use href="#term" /></svg>Download CLI</a
+            >
+          </div>
+          <small
+            >Apple Silicon &nbsp;·&nbsp; Unsigned DMG and ZIP &nbsp;·&nbsp;
+            <a
+              href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.1/SHA256SUMS"
+              >Checksums</a
+            ></small
+          >
+        </div>
+        <figure
+          aria-label="An exploded view of three benchmark layers for tasks, skills and results"
+        >
+          <svg
+            viewBox="0 0 560 520"
+            role="img"
+            aria-label="Three stacked green benchmark plates with a check mark on top"
+          >
+            <defs>
+              <pattern
+                id="dots"
+                width="17"
+                height="17"
+                patternUnits="userSpaceOnUse"
+              >
+                <circle cx="2" cy="2" r="1.1" fill="#bbcabd" />
+              </pattern>
+              <radialGradient id="fade">
+                <stop offset=".55" stop-color="white" />
+                <stop offset="1" stop-color="white" stop-opacity="0" />
+              </radialGradient>
+              <mask id="field">
+                <ellipse
+                  cx="280"
+                  cy="260"
+                  rx="320"
+                  ry="305"
+                  fill="url(#fade)"
+                />
+              </mask>
+              <linearGradient id="lime" x2="1" y2="1">
+                <stop stop-color="#e3ffa0" />
+                <stop offset="1" stop-color="#a4ed4b" />
+              </linearGradient>
+              <linearGradient id="edge">
+                <stop stop-color="#b1df68" />
+                <stop offset=".49" stop-color="#a3d85a" />
+                <stop offset=".52" stop-color="#81b840" />
+                <stop offset="1" stop-color="#98ce4a" />
+              </linearGradient>
+              <path
+                id="face"
+                d="M-177-11 -20-95 Q0-106 20-95 L177-11 Q197 0 177 11 L20 95 Q0 106-20 95 L-177 11 Q-197 0-177-11Z"
+              />
+              <path
+                id="side"
+                d="M-187 0v18q0 6 10 11l157 84q20 11 40 0l157-84q10-5 10-11V0"
+              />
+              <g id="pins" fill="#142f29">
+                <circle cx="-151" r="3" />
+                <circle cx="151" r="3" />
+                <circle cy="-82" r="3" />
+                <circle cy="82" r="3" />
+              </g>
+            </defs>
+            <rect
+              width="560"
+              height="520"
+              fill="url(#dots)"
+              mask="url(#field)"
+            />
+            <g
+              transform="translate(280 340)"
+              stroke="#113b32"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+            >
+              <use
+                href="#face"
+                y="42"
+                fill="#143e32"
+                opacity=".09"
+                stroke="none"
+              />
+              <use href="#side" fill="#11372e" />
+              <use href="#face" fill="#286451" />
+              <use href="#pins" />
+              <path
+                d="M-158 29l36 19m7 4 6 3"
+                stroke="#caff79"
+                stroke-width="5"
+                stroke-linecap="round"
+              />
+              <g transform="translate(0 -92)">
+                <use href="#side" fill="#77b498" />
+                <use href="#face" fill="#c4ebd7" />
+                <use href="#pins" />
+                <path
+                  d="M-128 0 0 68 128 0M-100-15 0 38 100-15"
+                  stroke="#4b9777"
+                  stroke-width="3"
+                  fill="none"
+                />
+                <path
+                  d="M106 58v-8m7 4v-8m7 4v-8m7 4v-8m7 4v-8m7 4v-8"
+                  stroke-width="3"
+                />
+              </g>
+              <path
+                d="M-151-182v89m302-89v89M0-102v88m0 18v72M-151-75V0m302-75V0"
+                stroke-dasharray="4 5"
+                stroke-width="1.5"
+              />
+              <g transform="translate(0 -184)">
+                <use href="#side" fill="url(#edge)" />
+                <use href="#face" fill="url(#lime)" />
+                <use href="#pins" />
+                <g transform="scale(1.41 .76)">
+                  <circle r="51" fill="#113b32" />
+                  <path
+                    d="m-23 1 15 15 32-34"
+                    stroke="#c5fa77"
+                    stroke-width="11"
+                    fill="none"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </g>
+            </g>
+            <g stroke="#417562" fill="none">
+              <path d="M382 109l48-29h70M130 269l-44 24H26M393 381l44 26h90" />
+              <g fill="#113b32">
+                <circle cx="382" cy="109" r="3" />
+                <circle cx="130" cy="269" r="3" />
+                <circle cx="393" cy="381" r="3" />
+              </g>
+            </g>
+            <g
+              font-family="monospace"
+              font-size="12"
+              letter-spacing="1.3"
+              fill="#244c40"
+            >
+              <text x="433" y="71">RESULTS</text>
+              <text x="26" y="284">SKILLS</text>
+              <text x="443" y="398">TASKS</text>
+            </g>
+          </svg>
+        </figure>
+      </section>
+      <section id="benchmark">
+        <div class="wrap pair">
+          <div>
+            <div class="eyebrow">01 &nbsp; / &nbsp; The benchmark</div>
+            <h2>Measure the lift<br />from a skill.</h2>
+            <p>
+              Start with a folder containing <code>SKILL.md</code> and
+              <code>evals/evals.json</code>. Skillbench pairs each case across
+              three modes.
+            </p>
+            <dl>
+              <dt>Without skill</dt>
+              <dd>Establish a baseline for the model alone.</dd>
+              <dt>With skill</dt>
+              <dd>Include the instructions and measure the change.</dd>
+              <dt>Discovery</dt>
+              <dd>See whether the agent chooses to load the skill.</dd>
+            </dl>
+          </div>
+          <article>
+            <div class="row">
+              <strong>invoice-extract</strong><span>Simulated</span>
+            </div>
+            <h3>Pass rate</h3>
+            <div class="row">Without skill <b>50%</b></div>
+            <meter aria-label="Without skill" min="0" max="100" value="50">
+              50%
+            </meter>
+            <div class="row">With skill <b>100%</b></div>
+            <meter aria-label="With skill" min="0" max="100" value="100">
+              100%
+            </meter>
+            <div class="row result">Lift <strong>+50 pp</strong></div>
+            <small>Offline example · Default effort · Fixed answers</small>
+          </article>
+        </div>
+      </section>
+      <section class="wrap pair tools">
+        <div>
+          <div class="eyebrow">02 &nbsp; / &nbsp; Desktop + CLI</div>
+          <h2>One project.<br />Two ways to run.</h2>
+          <p>
+            Edit cases, compare runs and inspect failures in the desktop app.
+            Use the CLI to repeat a benchmark or check a regression in CI. Both
+            share local history for the same project folder.
+          </p>
+        </div>
+        <div class="terminal">
+          <div class="row">
+            <span>Terminal</span><span>~/invoice-extract</span>
+          </div>
+          <pre><b>$</b> skillbench validate
+
+<b>$</b> skillbench plan --json
+
+<b>$</b> skillbench run
+
+<b>$</b> skillbench history</pre>
+        </div>
+      </section>
+      <section id="faq" class="wrap">
+        <h2>Common questions</h2>
+        <details open>
+          <summary>Is Skillbench free?</summary>
+          <p>
+            Yes. The desktop app and CLI are free. Try the built-in offline
+            example without an API key. Live runs use your own OpenAI or
+            Anthropic API credentials and may incur provider charges.
+          </p>
+        </details>
+        <details>
+          <summary>What do I need to get started?</summary>
+          <p>
+            Downloads are for Apple Silicon Macs. Open the DMG and drag
+            Skillbench into Applications, or extract the CLI ZIP and run
+            <code>./skillbench --help</code> in Terminal. These builds are
+            unsigned. Live evaluations require Podman.
+          </p>
+        </details>
+        <details>
+          <summary>What stays on my Mac?</summary>
+          <p>
+            Projects and run history stay local. Live benchmarks send prompts,
+            skill content and tool output to your configured provider. The
+            offline sample uses simulated answers.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="./"
+        ><img src="mark.svg" width="30" height="30" alt="" />Skillbench</a
+      ><a href="#download">Downloads ↑</a
+      ><a
+        href="https://github.com/parikshit-sood/skillbench/releases/tag/v0.1.0-alpha.1"
+        >GitHub ↗</a
+      >
+    </footer>
+  </body>
+</html>
