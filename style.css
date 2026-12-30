@@ -421,49 +421,38 @@ footer {
 
 .theme {
   position: relative;
-  display: flex;
-  align-items: center;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
 }
+.theme:hover { border-color: var(--muted); }
+.theme:focus-within { outline: 2px solid var(--ink); outline-offset: 3px; }
 .theme svg {
-  position: absolute;
-  left: 10px;
-  width: 18px;
-  height: 18px;
+  width: 19px;
+  height: 19px;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.8;
   stroke-linecap: round;
   stroke-linejoin: round;
-  pointer-events: none;
 }
-.theme svg > * { display: none; }
-[data-choice="light"] .light,
-[data-choice="dark"] .dark,
-[data-choice="system"] .system { display: initial; }
+[data-theme="dark"] .theme .light,
+[data-theme="light"] .theme .dark { display: none; }
+/* The native picker covers the icon, including its full touch target. */
 .theme select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
   cursor: pointer;
-  font: inherit;
-  font-size: 14px;
-  color: inherit;
-  background-color: var(--paper);
-  border: 1px solid var(--rule);
-  border-radius: 12px;
-  padding: 9px 6px 9px 34px;
-  min-height: 40px;
+  font-size: 16px;
 }
-.theme select:hover { border-color: var(--muted); }
-.theme select:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 @media (max-width: 1040px) {
   nav { gap: 16px; }
-  .theme select {
-    appearance: none;
-    width: 40px;
-    padding: 0;
-    color: transparent;
-    background: transparent;
-  }
-  .theme select:focus-visible { outline-color: var(--ink); }
-  .theme option { color: var(--ink); background: var(--paper); }
 }
 @media (max-width: 440px) {
   nav a[href*="github"] { display: none; }
