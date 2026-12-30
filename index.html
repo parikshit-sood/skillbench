@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Skillbench — Free Agent Skills benchmarks for Mac and CLI</title>
+    <title>Skillbench — Free Agent Skills benchmarks for macOS and Linux</title>
     <meta
       name="description"
-      content="Test Agent Skills with and without SKILL.md. Compare pass rates, skill discovery, latency and estimated cost with a free macOS desktop app and CLI for Apple Silicon."
+      content="Test Agent Skills with and without SKILL.md. Compare pass rates, skill discovery, latency and estimated cost with a free desktop app and CLI for Apple Silicon Macs, Linux x64 and Linux ARM64."
     />
     <link rel="canonical" href="https://parikshit-sood.github.io/skillbench/" />
     <meta
@@ -15,7 +15,7 @@
     />
     <meta
       property="og:description"
-      content="Run paired evaluations on your Mac. See when skills help, when agents find them and what each run costs."
+      content="Run paired evaluations on macOS and Linux. See when skills help, when agents find them and what each run costs."
     />
     <meta
       property="og:url"
@@ -31,7 +31,7 @@
         "@type": "SoftwareApplication",
         "name": "Skillbench",
         "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "macOS (Apple Silicon)",
+        "operatingSystem": ["macOS (Apple Silicon)", "Linux x64", "Linux ARM64"],
         "url": "https://parikshit-sood.github.io/skillbench/",
         "softwareVersion": "0.1.0-alpha.7",
         "downloadUrl": "https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.7/Skillbench-v0.1.0-alpha.7-macos-arm64.dmg",
@@ -75,31 +75,31 @@
       <section class="wrap hero" id="download">
         <div class="intro">
           <div class="eyebrow">
-            <i></i> Free for macOS &nbsp; / &nbsp; v0.1.0-alpha.7
+            <i></i> Free for macOS and Linux &nbsp; / &nbsp; v0.1.0-alpha.7
           </div>
           <h1>Do your skills<br />make agents<br /><em>better?</em></h1>
           <p>
             Run the same tasks with and without your Agent Skills. Compare
-            accuracy, discovery, and cost from your Mac or the command line.
+            accuracy, discovery, and cost on your desktop or the command line.
           </p>
-          <div class="actions">
-            <a
-              class="primary"
-              href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.7/Skillbench-v0.1.0-alpha.7-macos-arm64.dmg"
-              ><svg><use href="#down" /></svg>Download app</a
-            >
-            <a
-              href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.7/skillbench-v0.1.0-alpha.7-macos-arm64.zip"
-              ><svg><use href="#term" /></svg>Download CLI</a
-            >
+          <div class="downloads" role="group" aria-label="Downloads by platform">
+            <div class="actions">
+              <strong>macOS <span>Apple Silicon</span></strong>
+              <a class="primary" aria-label="Download macOS Apple Silicon app" href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.7/Skillbench-v0.1.0-alpha.7-macos-arm64.dmg"><svg><use href="#down" /></svg>App · DMG</a>
+              <a aria-label="Download macOS Apple Silicon CLI" href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.7/skillbench-v0.1.0-alpha.7-macos-arm64.zip"><svg><use href="#term" /></svg>CLI · ZIP</a>
+            </div>
+            <div class="actions">
+              <strong>Linux <span>x64</span></strong>
+              <a class="primary" aria-label="Download Linux x64 app" href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.7/Skillbench-v0.1.0-alpha.7-linux-x64.deb"><svg><use href="#down" /></svg>App · DEB</a>
+              <a aria-label="Download Linux x64 CLI" href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.7/skillbench-v0.1.0-alpha.7-linux-x64.tar.gz"><svg><use href="#term" /></svg>CLI · TAR.GZ</a>
+            </div>
+            <div class="actions">
+              <strong>Linux <span>ARM64</span></strong>
+              <a class="primary" aria-label="Download Linux ARM64 app" href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.7/Skillbench-v0.1.0-alpha.7-linux-arm64.deb"><svg><use href="#down" /></svg>App · DEB</a>
+              <a aria-label="Download Linux ARM64 CLI" href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.7/skillbench-v0.1.0-alpha.7-linux-arm64.tar.gz"><svg><use href="#term" /></svg>CLI · TAR.GZ</a>
+            </div>
           </div>
-          <small
-            >Apple Silicon &nbsp;·&nbsp; Unsigned DMG and ZIP &nbsp;·&nbsp;
-            <a
-              href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.7/SHA256SUMS"
-              >Checksums</a
-            ></small
-          >
+          <small>Checksums · <a href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.7/SHA256SUMS">macOS</a> · <a href="https://github.com/parikshit-sood/skillbench/releases/download/v0.1.0-alpha.7/SHA256SUMS-linux">Linux</a></small>
           <small class="terms">Free for noncommercial or internal business use.
             <a href="legal.html">View licenses</a></small>
         </div>
@@ -315,14 +315,22 @@
         <details>
           <summary>What do I need to get started?</summary>
           <p>
-            Downloads are for Apple Silicon Macs. Open the DMG and drag
-            Skillbench into Applications, or extract the CLI ZIP and run
-            <code>./skillbench --help</code> in Terminal. These builds are
-            unsigned. Live evaluations require Podman.
+            On Apple Silicon Macs, open the DMG and drag Skillbench into Applications.
+            On Debian-based Linux, install the DEB package. For the CLI, extract
+            the archive and run <code>./skillbench --help</code>.
+            Packages are unsigned. Live evaluations require Podman.
           </p>
         </details>
         <details>
-          <summary>What stays on my Mac?</summary>
+          <summary>Which Linux build should I choose?</summary>
+          <p>
+            Run <code>uname -m</code> in a terminal. Choose x64 for <code>x86_64</code>
+            or ARM64 for <code>aarch64</code>. Linux builds are previews.
+            To update, download the new package here.
+          </p>
+        </details>
+        <details>
+          <summary>What stays on my computer?</summary>
           <p>
             Projects and run history stay local. Live benchmarks send prompts,
             skill content and tool output to your configured provider.

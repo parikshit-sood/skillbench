@@ -1,6 +1,6 @@
 # Skillbench
 
-Free desktop and CLI benchmarks for Agent Skills. [Website and downloads](https://parikshit-sood.github.io/skillbench/) · [Releases](https://github.com/parikshit-sood/skillbench/releases)
+Free desktop and CLI benchmarks for Apple Silicon, Linux x64 and Linux ARM64. [Website and downloads](https://parikshit-sood.github.io/skillbench/) · [Releases](https://github.com/parikshit-sood/skillbench/releases)
 
 ## Licensing
 

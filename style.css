@@ -92,15 +92,32 @@ a svg {
 .navcta svg {
   width: 16px;
 }
+.downloads {
+  margin: 24px 0 12px;
+  max-width: 510px;
+}
 .actions {
-  gap: 12px;
-  margin: 32px 0 15px;
+  display: grid;
+  grid-template-columns: minmax(102px, 1fr) 1fr 1fr;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.actions strong { font-size: 16px; }
+.actions span {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
 }
 .actions a {
-  padding: 15px 24px;
+  padding: 12px 4px;
+  gap: 6px;
   font-weight: 600;
-  font-size: 16px;
+  font-size: 14px;
+  white-space: nowrap;
 }
+.actions svg { width: 16px; }
 .primary {
   background: #10392f;
   color: white;
@@ -309,10 +326,7 @@ footer {
   .wrap {
     width: 91%;
   }
-  .actions a {
-    padding: 13px;
-    font-size: 14px;
-  }
+  .actions a { font-size: 13px; }
   .pair {
     gap: 5%;
   }
@@ -365,15 +379,6 @@ footer {
   .navcta svg {
     display: none;
   }
-  .actions {
-    gap: 8px;
-    flex-wrap: wrap;
-  }
-  .actions a {
-    gap: 6px;
-    flex: auto;
-    padding: 13px 8px;
-  }
   .hero small {
     line-height: 1.6;
     font-size: 12px;
@@ -383,10 +388,10 @@ footer {
     font-size: 14px;
   }
 }
-@media (max-width: 410px) {
-  .actions a {
-    width: 100%;
-  }
+@media (max-width: 480px) {
+  .actions { grid-template-columns: 1fr 1fr; }
+  .actions strong { grid-column: 1 / -1; }
+  .actions span { display: inline; }
 }
 .terms { display: block; margin-top: 6px; }
 .legal { max-width: 760px; padding-bottom: 60px; }
