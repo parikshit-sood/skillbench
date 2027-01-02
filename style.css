@@ -30,6 +30,17 @@ pre {
   width: min(1180px, 88%);
   margin: auto;
 }
+.beta-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 7px 12px;
+  background: var(--lime);
+  color: #10392f;
+  font-size: 14px;
+  font-weight: 650;
+}
 header {
   border-bottom: 1px solid var(--rule);
 }
